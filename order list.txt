@@ -1,0 +1,12 @@
+<HTML>
+<head>
+<title>program for list</title>
+</head>
+<body>
+<ol>
+<li>tamil</li>
+<li>english</li>
+<li>maths</li>
+</ol>
+</body>
+</html>
